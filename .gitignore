@@ -22,6 +22,7 @@ _autosave-*
 *-rescue.lib
 *-rescue.dcm
 *-rescue.kicad_sym
+anchor_hat/anchor_hat/.history/
 
 # ---------------------------------------------------------------------------
 # Generated fabrication / assembly outputs
