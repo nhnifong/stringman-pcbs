@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "remote_power")(type "KiCad")(uri "${KIPRJMOD}/remote_power.kicad_sym")(options "")(descr "Project symbols"))
+)

@@ -102,6 +102,7 @@ report.txt
 # Per-project BOM CSVs (one line per board; add a line for any new board)
 anchor_hat/anchor_hat/anchor_hat.csv
 gripper_hat/gripper_hat/gripper_hat.csv
+remote_power/remote_power/remote_power.csv
 
 # Stray nested export directory KiCad has created here before
 gripper_hat/gripper_hat/gripper_hat/
