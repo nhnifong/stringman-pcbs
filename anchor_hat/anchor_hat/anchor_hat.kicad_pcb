@@ -1363,7 +1363,7 @@
 			)
 		)
 	)
-	(footprint "easyeda2kicad:CONN-TH_4P-XT30PW-M"
+	(footprint "stringman:CONN-TH_4P-XT30PW-M"
 		(layer "F.Cu")
 		(uuid "1ca5e227-2796-4428-aba5-ab93d7a7671a")
 		(at 125.075 89.6325)
@@ -3705,7 +3705,7 @@
 			)
 		)
 	)
-	(footprint "easyeda2kicad:CONN-TH_4P-XT30PW-M"
+	(footprint "stringman:CONN-TH_4P-XT30PW-M"
 		(layer "F.Cu")
 		(uuid "48ade23d-80b0-48e0-8541-97b713d4d1cd")
 		(at 148.875 89.6325)
@@ -5424,7 +5424,7 @@
 			)
 		)
 	)
-	(footprint "my_footprints:BarrelJack_vertical"
+	(footprint "stringman:BarrelJack_vertical"
 		(layer "F.Cu")
 		(uuid "7758de64-4c20-4ddc-9c15-7a0aa12bbf23")
 		(at 107.8 88.5875)
@@ -5727,7 +5727,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "easyeda2kicad:IND-SMD_L8.0-W8.0_FNR80XXS"
+	(footprint "stringman:IND-SMD_L8.0-W8.0_FNR80XXS"
 		(layer "F.Cu")
 		(uuid "85901e06-5d0a-4e3c-8437-b06c3b3eb450")
 		(at 121.7 81.2 90)

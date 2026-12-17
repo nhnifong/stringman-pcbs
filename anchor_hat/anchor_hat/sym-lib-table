@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "stringman")(type "KiCad")(uri "${KIPRJMOD}/../../lib/stringman.kicad_sym")(options "")(descr "Stringman shared symbols (repo lib/)"))
+)

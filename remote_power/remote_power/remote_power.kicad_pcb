@@ -2504,7 +2504,7 @@
 			)
 		)
 	)
-	(footprint "my_footprints:BarrelJack_vertical"
+	(footprint "stringman:BarrelJack_vertical"
 		(layer "F.Cu")
 		(uuid "97aa54da-3fd1-40bc-8ab7-429df049f08c")
 		(at 120.3 105.5 180)

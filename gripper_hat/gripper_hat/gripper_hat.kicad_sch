@@ -8936,7 +8936,7 @@
 				)
 			)
 		)
-		(property "Footprint" "22-03-5035:MOLEX_22-03-5035"
+		(property "Footprint" "stringman:MOLEX_22-03-5035"
 			(at 143.51 24.13 0)
 			(effects
 				(font
@@ -17108,7 +17108,7 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:RES-ADJ-SMD_3P-L4.5-W4.5-P2.30-BL-FS"
+		(property "Footprint" "stringman:RES-ADJ-SMD_3P-L4.5-W4.5-P2.30-BL-FS"
 			(at 72.39 169.418 90)
 			(effects
 				(font

@@ -1806,7 +1806,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "remote_power:RX480E-4C"
+		(symbol "stringman:RX480E-4C"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -3243,7 +3243,7 @@
 		)
 	)
 	(symbol
-		(lib_id "remote_power:RX480E-4C")
+		(lib_id "stringman:RX480E-4C")
 		(at 137.16 88.9 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5475,7 +5475,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "my_footprints:BarrelJack_vertical"
+		(property "Footprint" "stringman:BarrelJack_vertical"
 			(at 38.1 50.8 0)
 			(effects
 				(font
