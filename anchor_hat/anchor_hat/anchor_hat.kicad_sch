@@ -3,7 +3,7 @@
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "e63e39d7-6ac0-4ffd-8aa3-1841a4541b55")
-	(paper "A4")
+	(paper "A3")
 	(title_block
 		(date "15 nov 2012")
 	)
@@ -5131,6 +5131,163 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Regulator_Linear:MC78L05_SOT89"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -3.81 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MC78L05_SOT89"
+				(at -0.635 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-89-3"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.onsemi.com/pub/Collateral/MC78L00A-D.PDF"
+				(at 0 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Positive 100mA 30V Linear Regulator, Fixed Output 5V, SOT-89"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Voltage Regulator 100mA Positive"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?89*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MC78L05_SOT89_0_1"
+				(rectangle
+					(start -5.08 1.905)
+					(end 5.08 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "MC78L05_SOT89_1_1"
+				(pin power_out line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "IN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Regulator_Switching:TPS54302"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -5330,6 +5487,170 @@
 						)
 					)
 					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Switch:SW_Push"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 1.27 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SW_Push"
+				(at 0 -1.524 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Push button switch, generic, two pins"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "switch normally-open pushbutton push-button"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_Push_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -6603,6 +6924,178 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "stringman:RX480E-1A"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -5.08 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "RX480E-1A"
+				(at -5.08 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
+				(at 0 -11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://qiachip.com/products/rx480e-1a-dc2v-3v-5v-1ch-output-433mhz-rf-receiver-learning-code-decoder-module-433-mhz-wireless-for-remote-controls-1527-2262-encoding"
+				(at 0 -13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "QIACHIP 433.92MHz EV1527 learning-code 1-channel receiver module, 2-5V, high-level output. Pair by shorting KEY to GND. Mounted flat on a 1x4 2.54mm header"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "RF receiver 433MHz remote EV1527"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "RX480E-1A_0_1"
+				(rectangle
+					(start -5.08 7.62)
+					(end 5.08 -7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "RX480E-1A_1_1"
+				(pin input line
+					(at 7.62 -5.08 180)
+					(length 2.54)
+					(name "KEY"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 7.62 5.08 180)
+					(length 2.54)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -7.62 -5.08 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "Remote kill switch (no software in the loop)\nRX480E-1A OUT in toggle mode switches all of +24V:\nbuck/Pi, motors and slip ring. Receiver runs from unswitched +24V_IN."
+		(exclude_from_sim no)
+		(at 297.18 35.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "67dd734e-f215-49d9-bbc5-43879705a97b")
 	)
 	(text "Additional pin functions:\nhttps://pinout.xyz/"
 		(exclude_from_sim no)
@@ -6658,6 +7151,12 @@
 		(uuid "181abe7a-f941-42b6-bd46-aaa3131f90fb")
 	)
 	(junction
+		(at 322.58 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "19992d77-fc0f-4c66-9006-7ca261a9b9b9")
+	)
+	(junction
 		(at 161.29 130.81)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6674,6 +7173,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2bd5b6db-e308-4723-b5e2-25dd636de595")
+	)
+	(junction
+		(at 325.12 43.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "33938517-5eda-45ab-ad21-a91ddac66729")
 	)
 	(junction
 		(at 165.1 57.15)
@@ -6712,6 +7217,12 @@
 		(uuid "490b83d5-b99a-4c64-bbdb-596fd991c861")
 	)
 	(junction
+		(at 317.5 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4bd6f1b3-fae9-48a1-8ef5-488bbdeba595")
+	)
+	(junction
 		(at 256.54 130.81)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6722,6 +7233,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4fcc40be-03c8-49c5-ae2c-6e632d8f9399")
+	)
+	(junction
+		(at 161.29 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "55c1c01e-cd4d-42e7-9f85-21634b355612")
 	)
 	(junction
 		(at 68.58 128.27)
@@ -6754,12 +7271,6 @@
 		(uuid "75d21580-496f-47e3-ab1d-bc2b6fb49072")
 	)
 	(junction
-		(at 146.05 113.03)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "77ba9fab-4093-473b-adb9-25587dca4637")
-	)
-	(junction
 		(at 76.2 43.18)
 		(diameter 1.016)
 		(color 0 0 0 0)
@@ -6770,6 +7281,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8e2d4b79-c205-4fd1-9b3e-891e7b313687")
+	)
+	(junction
+		(at 320.04 43.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "918da930-fcfe-4878-b6f6-2c4debcd03f0")
 	)
 	(junction
 		(at 146.05 130.81)
@@ -6808,16 +7325,16 @@
 		(uuid "b5fdf4b0-7009-42fc-bac8-46c23042b6e8")
 	)
 	(junction
-		(at 161.29 113.03)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ba8df313-df67-4576-ac02-c0b93beedab4")
-	)
-	(junction
 		(at 168.91 146.05)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bade98e8-4b12-49af-9989-115d57867a31")
+	)
+	(junction
+		(at 335.28 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bd8dadde-2845-4e82-895a-f6aa5ae3b9aa")
 	)
 	(junction
 		(at 170.18 113.03)
@@ -6844,10 +7361,22 @@
 		(uuid "df9586c3-e376-4db1-81aa-9b349e9c9a24")
 	)
 	(junction
+		(at 325.12 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e98087f8-647a-4a75-8d41-5bf927c79174")
+	)
+	(junction
 		(at 190.5 40.64)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ea13d184-7c6d-4fc5-9ad3-588edaf5b0a1")
+	)
+	(junction
+		(at 345.44 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "effa5c5a-bed0-444d-b216-9281d28632d3")
 	)
 	(junction
 		(at 140.97 63.5)
@@ -6866,6 +7395,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f4dfe97c-c3d9-4fe1-b0ac-4fea957eee7c")
+	)
+	(junction
+		(at 353.06 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f6a3cc5a-fcbd-4006-be93-fb70c74596dd")
 	)
 	(junction
 		(at 58.42 76.2)
@@ -6966,16 +7501,6 @@
 			(type solid)
 		)
 		(uuid "01e536fb-12ab-43ce-a95e-82675e37d4b7")
-	)
-	(wire
-		(pts
-			(xy 135.89 113.03) (xy 146.05 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0248a1df-0adc-4e5d-bfcd-5041444ee589")
 	)
 	(wire
 		(pts
@@ -7109,6 +7634,16 @@
 	)
 	(wire
 		(pts
+			(xy 322.58 91.44) (xy 332.74 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18ace217-6e3e-4bc2-a5f6-59dc2b6ddff2")
+	)
+	(wire
+		(pts
 			(xy 215.9 120.65) (xy 215.9 123.19)
 		)
 		(stroke
@@ -7136,6 +7671,16 @@
 			(type default)
 		)
 		(uuid "1cf7837f-7b3e-4be1-82fe-20b7bfb0c0ef")
+	)
+	(wire
+		(pts
+			(xy 302.26 73.66) (xy 299.72 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2127a8ee-5e1e-4003-92ae-f61d792aab79")
 	)
 	(wire
 		(pts
@@ -7186,6 +7731,16 @@
 			(type default)
 		)
 		(uuid "27fb5015-4442-4650-a8e3-84c73b0fd9e0")
+	)
+	(wire
+		(pts
+			(xy 320.04 50.8) (xy 325.12 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28bdc0b0-3f13-44f9-9e3a-472caee950ab")
 	)
 	(wire
 		(pts
@@ -7246,6 +7801,16 @@
 			(type default)
 		)
 		(uuid "31808100-14f9-43c1-883f-41a3a3f170db")
+	)
+	(wire
+		(pts
+			(xy 146.05 113.03) (xy 161.29 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32229f88-8ca9-42c5-ad40-7a2aa6e56976")
 	)
 	(wire
 		(pts
@@ -7499,6 +8064,16 @@
 	)
 	(wire
 		(pts
+			(xy 350.52 43.18) (xy 355.6 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52e90da4-8713-475c-989d-fe3710a19b1a")
+	)
+	(wire
+		(pts
 			(xy 125.73 54.61) (xy 130.81 54.61)
 		)
 		(stroke
@@ -7679,6 +8254,16 @@
 	)
 	(wire
 		(pts
+			(xy 325.12 49.53) (xy 325.12 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6580009c-08e4-4ca3-81c1-bb94638f77cf")
+	)
+	(wire
+		(pts
 			(xy 215.9 87.63) (xy 218.44 87.63)
 		)
 		(stroke
@@ -7709,6 +8294,16 @@
 	)
 	(wire
 		(pts
+			(xy 297.18 91.44) (xy 304.8 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68c4d761-5a41-4283-8910-6cf831db181a")
+	)
+	(wire
+		(pts
 			(xy 31.75 55.88) (xy 60.96 55.88)
 		)
 		(stroke
@@ -7726,6 +8321,16 @@
 			(type default)
 		)
 		(uuid "6d268eb1-d01a-4a6a-9b41-49dd9ccc0cb7")
+	)
+	(wire
+		(pts
+			(xy 317.5 63.5) (xy 327.66 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f29b15c-0205-4e69-ad87-815e7c11b969")
 	)
 	(wire
 		(pts
@@ -7816,6 +8421,16 @@
 			(type default)
 		)
 		(uuid "74161f66-7350-4f06-9d9d-31bc014f148f")
+	)
+	(wire
+		(pts
+			(xy 325.12 43.18) (xy 325.12 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74a81141-e3f9-4e8e-8398-afb01473b7d6")
 	)
 	(wire
 		(pts
@@ -7916,6 +8531,16 @@
 			(type default)
 		)
 		(uuid "7e242057-7332-49ad-9edb-e06c8cc73bf2")
+	)
+	(wire
+		(pts
+			(xy 347.98 91.44) (xy 353.06 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e8011c1-4195-4646-8f97-fd02555744f9")
 	)
 	(wire
 		(pts
@@ -8036,6 +8661,16 @@
 			(type solid)
 		)
 		(uuid "8930c626-5f36-458c-88ae-90e6918556cc")
+	)
+	(wire
+		(pts
+			(xy 325.12 43.18) (xy 340.36 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a24d203-69ec-4b3b-bd59-f79208d071a3")
 	)
 	(wire
 		(pts
@@ -8249,6 +8884,26 @@
 	)
 	(wire
 		(pts
+			(xy 335.28 63.5) (xy 337.82 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa36636a-b59d-4e28-bb88-abb6a52d3987")
+	)
+	(wire
+		(pts
+			(xy 307.34 43.18) (xy 320.04 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac0f4b13-4813-4d7c-b7e0-0ca36b516aa2")
+	)
+	(wire
+		(pts
 			(xy 161.29 113.03) (xy 161.29 116.84)
 		)
 		(stroke
@@ -8326,16 +8981,6 @@
 			(type solid)
 		)
 		(uuid "b36591f4-a77c-49fb-84e3-ce0d65ee7c7c")
-	)
-	(wire
-		(pts
-			(xy 146.05 113.03) (xy 161.29 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b737eabe-d3a0-45a9-a4b7-2c2110026ab1")
 	)
 	(wire
 		(pts
@@ -8519,6 +9164,16 @@
 	)
 	(wire
 		(pts
+			(xy 317.5 91.44) (xy 322.58 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c61b1164-9606-457a-b225-1fc9eb86b951")
+	)
+	(wire
+		(pts
 			(xy 243.84 115.57) (xy 243.84 120.65)
 		)
 		(stroke
@@ -8619,6 +9274,16 @@
 	)
 	(wire
 		(pts
+			(xy 353.06 91.44) (xy 363.22 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2e5d42a-8798-4fa0-9062-75eccd7a351c")
+	)
+	(wire
+		(pts
 			(xy 187.96 69.85) (xy 187.96 80.01)
 		)
 		(stroke
@@ -8626,6 +9291,16 @@
 			(type default)
 		)
 		(uuid "d38b98d2-9ece-416e-b586-f931606d671a")
+	)
+	(wire
+		(pts
+			(xy 302.26 66.04) (xy 297.18 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d977d7ec-e616-4d03-8b3e-be15896143fa")
 	)
 	(wire
 		(pts
@@ -8656,6 +9331,16 @@
 			(type solid)
 		)
 		(uuid "ddb5ec2a-613c-4ee5-b250-77656b088e84")
+	)
+	(wire
+		(pts
+			(xy 312.42 91.44) (xy 317.5 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de01d0ae-33d2-43d5-a862-59f119b3ed39")
 	)
 	(wire
 		(pts
@@ -8759,6 +9444,16 @@
 	)
 	(wire
 		(pts
+			(xy 325.12 50.8) (xy 345.44 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6d6e9e5-56eb-45d5-81ca-a8754dc2a2a1")
+	)
+	(wire
+		(pts
 			(xy 60.96 50.8) (xy 31.75 50.8)
 		)
 		(stroke
@@ -8776,6 +9471,16 @@
 			(type solid)
 		)
 		(uuid "f9e11340-14c0-4808-933b-bc348b73b18e")
+	)
+	(wire
+		(pts
+			(xy 320.04 43.18) (xy 325.12 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fca29c3f-ef5c-413b-9e83-b1f82ae0cf3d")
 	)
 	(wire
 		(pts
@@ -8807,6 +9512,16 @@
 		)
 		(uuid "03068b0e-8959-4059-ad09-88b28885837f")
 	)
+	(label "+24V_IN"
+		(at 307.34 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "07b1379c-d008-4d41-897f-ab9aa31f5b9f")
+	)
 	(label "ID_SDA"
 		(at 31.75 60.96 0)
 		(effects
@@ -8826,6 +9541,16 @@
 			(justify left bottom)
 		)
 		(uuid "0bec16b3-1718-4967-abb5-89274b1e4c31")
+	)
+	(label "+24V_IN"
+		(at 135.89 113.03 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "14e2fd50-eb16-4b05-89ea-000b160d732b")
 	)
 	(label "GPIO17"
 		(at 259.08 105.41 0)
@@ -9017,6 +9742,16 @@
 		)
 		(uuid "6a63dbe8-50e2-4ffb-a55f-e0df0f695e9b")
 	)
+	(label "+5V_RX"
+		(at 363.22 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6c77affe-c9c7-4d0b-a854-8a7e05edec9b")
+	)
 	(label "GPIO11{slash}SPI0.SCLK"
 		(at 63.5 118.11 0)
 		(effects
@@ -9107,6 +9842,16 @@
 		)
 		(uuid "b2ab078a-8774-4d1b-9381-5fcf23cc6a42")
 	)
+	(label "+24V_IN"
+		(at 297.18 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b424f54d-49a1-4387-be46-73e7cfb58223")
+	)
 	(label "GPIO20{slash}PCM.DIN"
 		(at 100.33 73.66 180)
 		(effects
@@ -9156,6 +9901,26 @@
 			(justify left bottom)
 		)
 		(uuid "be69358e-7524-419c-be9e-7fedc327e45b")
+	)
+	(label "+24V_IN"
+		(at 215.9 58.42 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cd8e4dc1-fa0c-4f75-aacc-964590aa3a61")
+	)
+	(label "+5V_RX"
+		(at 297.18 66.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "dbedfd80-37e4-4924-863a-473baeaa339b")
 	)
 	(label "GPIO11{slash}SPI0.SCLK"
 		(at 31.75 55.88 0)
@@ -9876,7 +10641,7 @@
 				)
 			)
 		)
-		(property "manufacturer name" ""
+		(property "manufacturer name" "UNI-ROYAL"
 			(at 170.18 127 0)
 			(hide yes)
 			(show_name no)
@@ -9887,7 +10652,7 @@
 				)
 			)
 		)
-		(property "manufacturer part number" ""
+		(property "manufacturer part number" "0603WAF3902T5E"
 			(at 170.18 127 0)
 			(hide yes)
 			(show_name no)
@@ -9898,7 +10663,7 @@
 				)
 			)
 		)
-		(property "jlc part" ""
+		(property "jlc part" "C23153"
 			(at 170.18 127 0)
 			(hide yes)
 			(show_name no)
@@ -9980,6 +10745,17 @@
 				)
 			)
 		)
+		(property "jlc part" "C342620"
+			(at 146.05 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 146.05 120.65 0)
 			(hide yes)
@@ -9991,7 +10767,7 @@
 				)
 			)
 		)
-		(property "manufacturer name" ""
+		(property "manufacturer name" "TDK"
 			(at 146.05 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -10002,7 +10778,7 @@
 				)
 			)
 		)
-		(property "manufacturer part number" ""
+		(property "manufacturer part number" "C3216X5R1V226MTJ00E"
 			(at 146.05 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -10186,7 +10962,7 @@
 	)
 	(symbol
 		(lib_id "power:+24V")
-		(at 146.05 113.03 0)
+		(at 161.29 113.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10197,7 +10973,7 @@
 		(fields_autoplaced yes)
 		(uuid "0f9c9e83-c363-4e77-b4b6-737c5c2c8006")
 		(property "Reference" "#PWR011"
-			(at 146.05 116.84 0)
+			(at 161.29 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10208,7 +10984,7 @@
 			)
 		)
 		(property "Value" "+24V"
-			(at 146.05 107.95 0)
+			(at 161.29 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10218,7 +10994,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 146.05 113.03 0)
+			(at 161.29 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10229,7 +11005,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 146.05 113.03 0)
+			(at 161.29 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10240,7 +11016,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+24V\""
-			(at 146.05 113.03 0)
+			(at 161.29 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10257,6 +11033,83 @@
 			(project "anchor_hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 335.28 71.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "11113197-f62a-4f42-b4a7-2253138bb8a6")
+		(property "Reference" "#PWR042"
+			(at 335.28 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 335.28 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 335.28 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 335.28 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 335.28 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3bd67a82-910a-42cc-a120-36da695bf75e")
+		)
+		(instances
+			(project "anchor_hat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -10318,6 +11171,17 @@
 				)
 			)
 		)
+		(property "jlc part" "C1671"
+			(at 215.9 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 215.9 118.11 0)
 			(hide yes)
@@ -10329,7 +11193,7 @@
 				)
 			)
 		)
-		(property "manufacturer name" ""
+		(property "manufacturer name" "Samsung"
 			(at 215.9 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -10340,7 +11204,7 @@
 				)
 			)
 		)
-		(property "manufacturer part number" ""
+		(property "manufacturer part number" "CL10C470JB8NNNC"
 			(at 215.9 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -10483,84 +11347,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+24V")
-		(at 215.9 58.42 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "16a5dded-8c76-414d-a502-50c93aab5e56")
-		(property "Reference" "#PWR09"
-			(at 215.9 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+24V"
-			(at 215.9 53.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 215.9 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 215.9 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+24V\""
-			(at 215.9 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "352df9e0-f640-4f5c-89fa-c40e63da45e7")
-		)
-		(instances
-			(project "anchor_hat"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "#PWR09")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C_Small")
 		(at 148.59 31.75 90)
 		(unit 1)
@@ -10614,6 +11400,17 @@
 				)
 			)
 		)
+		(property "jlc part" "C14663"
+			(at 148.59 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 148.59 31.75 0)
 			(hide yes)
@@ -10625,7 +11422,7 @@
 				)
 			)
 		)
-		(property "manufacturer name" ""
+		(property "manufacturer name" "YAGEO"
 			(at 148.59 31.75 90)
 			(hide yes)
 			(show_name no)
@@ -10636,7 +11433,7 @@
 				)
 			)
 		)
-		(property "manufacturer part number" ""
+		(property "manufacturer part number" "CC0603KRX7R9BB104"
 			(at 148.59 31.75 90)
 			(hide yes)
 			(show_name no)
@@ -10726,7 +11523,7 @@
 				)
 			)
 		)
-		(property "manufacturer name" ""
+		(property "manufacturer name" "UNI-ROYAL"
 			(at 267.97 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -10737,7 +11534,7 @@
 				)
 			)
 		)
-		(property "manufacturer part number" ""
+		(property "manufacturer part number" "0603WAF1001T5E"
 			(at 267.97 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -10748,7 +11545,7 @@
 				)
 			)
 		)
-		(property "jlc part" ""
+		(property "jlc part" "C21190"
 			(at 267.97 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -10838,7 +11635,7 @@
 				)
 			)
 		)
-		(property "manufacturer name" ""
+		(property "manufacturer name" "UNI-ROYAL"
 			(at 279.4 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -10849,7 +11646,7 @@
 				)
 			)
 		)
-		(property "manufacturer part number" ""
+		(property "manufacturer part number" "0603WAF1002T5E"
 			(at 279.4 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -10860,7 +11657,7 @@
 				)
 			)
 		)
-		(property "jlc part" ""
+		(property "jlc part" "C25804"
 			(at 279.4 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -10881,6 +11678,120 @@
 			(project "anchor_hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "R15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 363.22 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1fb98af9-c11e-4fd0-9084-4fb589627135")
+		(property "Reference" "C14"
+			(at 365.76 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100 nf"
+			(at 365.76 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 363.22 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 363.22 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RX480E-1A decoupling"
+			(at 363.22 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer name" "YAGEO"
+			(at 363.22 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer part number" "CC0603KRX7R9BB104"
+			(at 363.22 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "jlc part" "C14663"
+			(at 363.22 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f7249e14-d1bf-49d2-b63e-1a299cdb8e82")
+		)
+		(pin "2"
+			(uuid "8dd420a6-21df-42b3-bf4b-33d80d71d691")
+		)
+		(instances
+			(project "anchor_hat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -11019,6 +11930,17 @@
 				)
 			)
 		)
+		(property "jlc part" "C22787"
+			(at 165.1 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Resistor, US symbol"
 			(at 165.1 53.34 0)
 			(hide yes)
@@ -11030,7 +11952,7 @@
 				)
 			)
 		)
-		(property "manufacturer name" ""
+		(property "manufacturer name" "UNI-ROYAL"
 			(at 165.1 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -11041,7 +11963,7 @@
 				)
 			)
 		)
-		(property "manufacturer part number" ""
+		(property "manufacturer part number" "0603WAF1200T5E"
 			(at 165.1 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -11062,6 +11984,83 @@
 			(project "anchor_hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 363.22 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2a208c03-fcd2-4d96-9a68-33af210bb87f")
+		(property "Reference" "#PWR047"
+			(at 363.22 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 363.22 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 363.22 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 363.22 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 363.22 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "38007b45-eb50-4eb9-a83c-ad4f45afe797")
+		)
+		(instances
+			(project "anchor_hat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -11121,6 +12120,17 @@
 				)
 			)
 		)
+		(property "jlc part" "C1653"
+			(at 60.96 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 60.96 128.27 0)
 			(hide yes)
@@ -11132,7 +12142,7 @@
 				)
 			)
 		)
-		(property "manufacturer name" ""
+		(property "manufacturer name" "Samsung"
 			(at 60.96 128.27 90)
 			(hide yes)
 			(show_name no)
@@ -11143,7 +12153,7 @@
 				)
 			)
 		)
-		(property "manufacturer part number" ""
+		(property "manufacturer part number" "CL10C220JB8NNNC"
 			(at 60.96 128.27 90)
 			(hide yes)
 			(show_name no)
@@ -11243,6 +12253,349 @@
 			(project "anchor_hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 345.44 54.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2bbc86fd-76a4-4e6e-9942-485dd40b0b14")
+		(property "Reference" "R17"
+			(at 342.9 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100kOhm"
+			(at 342.9 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 345.44 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 345.44 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Q4 gate to Q5 drain; with R16 sets Q4 Vgs to -12V"
+			(at 345.44 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer name" "UNI-ROYAL"
+			(at 345.44 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer part number" "0603WAF1003T5E"
+			(at 345.44 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "jlc part" "C25803"
+			(at 345.44 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2b979c05-d598-465d-b676-3683abee1448")
+		)
+		(pin "2"
+			(uuid "460c9d1a-797d-419f-b9b1-e0d37959f17f")
+		)
+		(instances
+			(project "anchor_hat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "R17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Regulator_Linear:MC78L05_SOT89")
+		(at 340.36 91.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "322983c5-e025-4722-994b-bbaebee5f3ee")
+		(property "Reference" "U5"
+			(at 340.36 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "78L05G-AB3-R"
+			(at 340.36 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-89-3"
+			(at 340.36 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/MC78L00A-D.PDF"
+			(at 340.36 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Always-on 5V for the RX480E-1A, fed from unswitched +24V_IN"
+			(at 340.36 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer name" "UTC"
+			(at 340.36 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer part number" "78L05G-AB3-R"
+			(at 340.36 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "jlc part" "C71136"
+			(at 340.36 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "09100840-e1d6-4438-87de-3e124a98ea29")
+		)
+		(pin "2"
+			(uuid "56fd8949-83bf-4fbb-ba4a-bcbdc4967bef")
+		)
+		(pin "1"
+			(uuid "0871262a-3c0a-4119-b372-d9a370abc9d8")
+		)
+		(instances
+			(project "anchor_hat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 320.04 46.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "329a6dd5-ffe0-4759-a143-e3b44be05aa8")
+		(property "Reference" "R16"
+			(at 317.5 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100kOhm"
+			(at 317.5 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 320.04 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 320.04 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Gate-to-source pull-up; holds Q4 off"
+			(at 320.04 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer name" "UNI-ROYAL"
+			(at 320.04 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer part number" "0603WAF1003T5E"
+			(at 320.04 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "jlc part" "C25803"
+			(at 320.04 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "62c61121-da17-4aba-81cc-129e5f673c58")
+		)
+		(pin "2"
+			(uuid "010ad170-4c0f-4515-87a1-5512e6227e78")
+		)
+		(instances
+			(project "anchor_hat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -11655,6 +13008,17 @@
 				)
 			)
 		)
+		(property "jlc part" "C14663"
+			(at 199.39 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 199.39 113.03 0)
 			(hide yes)
@@ -11666,7 +13030,7 @@
 				)
 			)
 		)
-		(property "manufacturer name" ""
+		(property "manufacturer name" "YAGEO"
 			(at 199.39 113.03 90)
 			(hide yes)
 			(show_name no)
@@ -11677,7 +13041,7 @@
 				)
 			)
 		)
-		(property "manufacturer part number" ""
+		(property "manufacturer part number" "CC0603KRX7R9BB104"
 			(at 199.39 113.03 90)
 			(hide yes)
 			(show_name no)
@@ -11781,6 +13145,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 317.5 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3e11a058-93c8-4a4e-92bf-e2be7e692d44")
+		(property "Reference" "#PWR044"
+			(at 317.5 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 317.5 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 317.5 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 317.5 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 317.5 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5b44bf3b-d557-4572-9bba-4152156a6aa1")
+		)
+		(instances
+			(project "anchor_hat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR044")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_US")
 		(at 156.21 157.48 0)
 		(unit 1)
@@ -11846,7 +13287,7 @@
 				)
 			)
 		)
-		(property "manufacturer name" ""
+		(property "manufacturer name" "UNI-ROYAL"
 			(at 156.21 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -11857,7 +13298,7 @@
 				)
 			)
 		)
-		(property "manufacturer part number" ""
+		(property "manufacturer part number" "0603WAF1003T5E"
 			(at 156.21 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -11868,7 +13309,7 @@
 				)
 			)
 		)
-		(property "jlc part" ""
+		(property "jlc part" "C25803"
 			(at 156.21 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -12027,6 +13468,17 @@
 				)
 			)
 		)
+		(property "jlc part" "C25804"
+			(at 123.19 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Resistor, US symbol"
 			(at 123.19 140.97 0)
 			(hide yes)
@@ -12038,7 +13490,7 @@
 				)
 			)
 		)
-		(property "manufacturer name" ""
+		(property "manufacturer name" "UNI-ROYAL"
 			(at 123.19 140.97 90)
 			(hide yes)
 			(show_name no)
@@ -12049,7 +13501,7 @@
 				)
 			)
 		)
-		(property "manufacturer part number" ""
+		(property "manufacturer part number" "0603WAF1002T5E"
 			(at 123.19 140.97 90)
 			(hide yes)
 			(show_name no)
@@ -12139,7 +13591,7 @@
 				)
 			)
 		)
-		(property "manufacturer name" ""
+		(property "manufacturer name" "UNI-ROYAL"
 			(at 252.73 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -12150,7 +13602,7 @@
 				)
 			)
 		)
-		(property "manufacturer part number" ""
+		(property "manufacturer part number" "0603WAF1001T5E"
 			(at 252.73 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -12161,7 +13613,7 @@
 				)
 			)
 		)
-		(property "jlc part" ""
+		(property "jlc part" "C21190"
 			(at 252.73 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -12575,6 +14027,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 345.44 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5ff70ee6-1d81-42a5-81f3-8f503a603e69")
+		(property "Reference" "#PWR041"
+			(at 345.44 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 345.44 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 345.44 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 345.44 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 345.44 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c746a8f2-6c70-4e98-bb5d-bc7358ae7a6c")
+		)
+		(instances
+			(project "anchor_hat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR041")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Diode:SMAJ6.0A")
 		(at 266.7 123.19 270)
 		(unit 1)
@@ -12683,6 +14212,200 @@
 			(project "anchor_hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_FET:2N7002")
+		(at 342.9 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6930598d-f7ab-4f88-b41d-dc5a40656c07")
+		(property "Reference" "Q5"
+			(at 347.98 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2N7002"
+			(at 347.98 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 342.9 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 342.9 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Driven by RX480E-1A OUT; pulls Q4 gate low to turn on"
+			(at 342.9 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer name" "CJ"
+			(at 342.9 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer part number" "2N7002"
+			(at 342.9 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "jlc part" "C8545"
+			(at 342.9 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ce3d30fb-eaf2-4d4d-a442-6c7fe193110e")
+		)
+		(pin "2"
+			(uuid "d9021269-2823-4f4a-912a-a018b74e59b7")
+		)
+		(pin "3"
+			(uuid "5f447568-5ae1-4ab0-b619-2011af8d0f2f")
+		)
+		(instances
+			(project "anchor_hat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "Q5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 340.36 99.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "70408b07-4586-4a42-8968-ef7a234ebd1f")
+		(property "Reference" "#PWR045"
+			(at 340.36 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 340.36 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 340.36 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 340.36 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 340.36 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "19908c90-20ed-4a91-a82b-4ad1cf6d250c")
+		)
+		(instances
+			(project "anchor_hat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -12895,6 +14618,17 @@
 				)
 			)
 		)
+		(property "jlc part" "C1653"
+			(at 60.96 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 60.96 135.89 0)
 			(hide yes)
@@ -12906,7 +14640,7 @@
 				)
 			)
 		)
-		(property "manufacturer name" ""
+		(property "manufacturer name" "Samsung"
 			(at 60.96 135.89 90)
 			(hide yes)
 			(show_name no)
@@ -12917,7 +14651,7 @@
 				)
 			)
 		)
-		(property "manufacturer part number" ""
+		(property "manufacturer part number" "CL10C220JB8NNNC"
 			(at 60.96 135.89 90)
 			(hide yes)
 			(show_name no)
@@ -12938,6 +14672,120 @@
 			(project "anchor_hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 325.12 46.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "814378fb-a0ea-46c1-aa30-571454c0a8af")
+		(property "Reference" "C11"
+			(at 327.66 45.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100 nf"
+			(at 327.66 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 325.12 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 325.12 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Gate-to-source soft-start for Q4"
+			(at 325.12 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer name" "YAGEO"
+			(at 325.12 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer part number" "CC0603KRX7R9BB104"
+			(at 325.12 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "jlc part" "C14663"
+			(at 325.12 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "05c9f5e5-a22e-4d03-8d8b-8c4cf7446d0e")
+		)
+		(pin "2"
+			(uuid "f951ad83-2fc3-49b2-8fde-c2accf62ddc9")
+		)
+		(instances
+			(project "anchor_hat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -12999,6 +14847,17 @@
 				)
 			)
 		)
+		(property "jlc part" "C25803"
+			(at 227.33 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Resistor, US symbol"
 			(at 227.33 119.38 0)
 			(hide yes)
@@ -13010,7 +14869,7 @@
 				)
 			)
 		)
-		(property "manufacturer name" ""
+		(property "manufacturer name" "UNI-ROYAL"
 			(at 227.33 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -13021,7 +14880,7 @@
 				)
 			)
 		)
-		(property "manufacturer part number" ""
+		(property "manufacturer part number" "0603WAF1003T5E"
 			(at 227.33 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -13069,7 +14928,7 @@
 				)
 			)
 		)
-		(property "Value" "SM04B-SRSS-TB(LF)(SN)"
+		(property "Value" "BM04B-SRSS-TB(LF)(SN)"
 			(at 259.08 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13079,7 +14938,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal"
+		(property "Footprint" "Connector_JST:JST_SH_BM04B-SRSS-TB_1x04-1MP_P1.00mm_Vertical"
 			(at 280.67 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -13101,7 +14960,7 @@
 				)
 			)
 		)
-		(property "Description" "JST SH 1.0mm 4-pin side-entry SMD header - 4-wire PWM fan"
+		(property "manufacturer part number" "BM04B-SRSS-TB(LF)(SN)"
 			(at 280.67 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -13112,7 +14971,29 @@
 				)
 			)
 		)
-		(property "jlc part" "C160404"
+		(property "manufacturer name" "JST"
+			(at 280.67 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "JST SH 1.0mm 4-pin vertical (top-entry) SMD header - 4-wire PWM fan"
+			(at 280.67 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "jlc part" "C160390"
 			(at 280.67 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -13208,7 +15089,7 @@
 				)
 			)
 		)
-		(property "manufacturer name" ""
+		(property "manufacturer name" "UNI-ROYAL"
 			(at 142.24 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -13219,7 +15100,7 @@
 				)
 			)
 		)
-		(property "manufacturer part number" ""
+		(property "manufacturer part number" "0603WAF1002T5E"
 			(at 142.24 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -13230,7 +15111,7 @@
 				)
 			)
 		)
-		(property "jlc part" ""
+		(property "jlc part" "C25804"
 			(at 142.24 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -13322,7 +15203,7 @@
 				)
 			)
 		)
-		(property "manufacturer name" ""
+		(property "manufacturer name" "JST"
 			(at 223.52 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -13333,7 +15214,7 @@
 				)
 			)
 		)
-		(property "manufacturer part number" ""
+		(property "manufacturer part number" "B2B-PH-SM4-TB(LF)(SN)"
 			(at 223.52 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -13344,7 +15225,7 @@
 				)
 			)
 		)
-		(property "jlc part" "C265284"
+		(property "jlc part" "C160352"
 			(at 223.52 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -13365,6 +15246,118 @@
 			(project "anchor_hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 331.47 63.5 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8cf5ebe0-4520-411a-86de-48c150fe9ecf")
+		(property "Reference" "R18"
+			(at 331.47 57.15 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1kOhm"
+			(at 331.47 59.69 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 331.47 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 331.47 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Series resistor from RX480E-1A OUT"
+			(at 331.47 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer name" "UNI-ROYAL"
+			(at 331.47 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer part number" "0603WAF1001T5E"
+			(at 331.47 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "jlc part" "C21190"
+			(at 331.47 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "571ca7d7-3b22-4e94-91e5-09ac08fa6419")
+		)
+		(pin "2"
+			(uuid "5ef59413-2cd1-472d-80d1-acac6f693e8e")
+		)
+		(instances
+			(project "anchor_hat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -13717,6 +15710,195 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+24V")
+		(at 355.6 43.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9d79a982-b09a-4076-8fea-8ebf92d88cee")
+		(property "Reference" "#PWR040"
+			(at 355.6 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+24V"
+			(at 355.6 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 355.6 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 355.6 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 355.6 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d4fd5568-bd3c-483b-bcce-911db0cd9768")
+		)
+		(instances
+			(project "anchor_hat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR040")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 308.61 91.44 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a3a1cb95-5fd0-4997-a903-d9d6bc0ae118")
+		(property "Reference" "R20"
+			(at 308.61 85.09 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470 Ohm"
+			(at 308.61 87.63 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+			(at 308.61 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 308.61 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Drops 78L05 input and limits surge current"
+			(at 308.61 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer name" "UNI-ROYAL"
+			(at 308.61 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer part number" "1206W4F4700T5E"
+			(at 308.61 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "jlc part" "C4502"
+			(at 308.61 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a48275ca-e1df-4ba1-b15a-1015119734d9")
+		)
+		(pin "2"
+			(uuid "a3c81db9-96de-4688-867e-189db79523ec")
+		)
+		(instances
+			(project "anchor_hat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "R20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_name "+3.3V_2")
 		(lib_id "power:+3.3V")
 		(at 100.33 100.33 0)
@@ -13910,6 +16092,274 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 322.58 91.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "aa630abc-de9f-45e5-9c4c-7acb2ae54795")
+		(property "Reference" "#FLG05"
+			(at 322.58 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 322.58 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 322.58 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 322.58 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 322.58 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "36b8741d-10de-447b-83c7-ddee6a790af3")
+		)
+		(instances
+			(project "anchor_hat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#FLG05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 317.5 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "aad72955-2143-4930-b258-420ef6847395")
+		(property "Reference" "C12"
+			(at 320.04 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1 uf 50v"
+			(at 320.04 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 317.5 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 317.5 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "78L05 input"
+			(at 317.5 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer name" "Samsung"
+			(at 317.5 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer part number" "CL21B105KBFNNNE"
+			(at 317.5 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "jlc part" "C28323"
+			(at 317.5 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7b4f523e-a7a9-4a3f-a78d-3ff39b608a9f")
+		)
+		(pin "2"
+			(uuid "dc42166e-f74d-4503-95eb-d1429d556b14")
+		)
+		(instances
+			(project "anchor_hat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "C12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 327.66 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ae078f42-6684-4947-bddc-8ebb4f0d51ee")
+		(property "Reference" "#PWR048"
+			(at 327.66 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 327.66 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 327.66 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 327.66 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 327.66 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "52150c24-378c-4638-96f8-b845f84c1149")
+		)
+		(instances
+			(project "anchor_hat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR048")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 256.54 123.19 0)
 		(unit 1)
@@ -13965,6 +16415,17 @@
 				)
 			)
 		)
+		(property "jlc part" "C96123"
+			(at 256.54 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 256.54 123.19 0)
 			(hide yes)
@@ -13976,7 +16437,7 @@
 				)
 			)
 		)
-		(property "manufacturer name" ""
+		(property "manufacturer name" "Samsung"
 			(at 256.54 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -13987,7 +16448,7 @@
 				)
 			)
 		)
-		(property "manufacturer part number" ""
+		(property "manufacturer part number" "CL31A476MPHNNNE"
 			(at 256.54 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -14261,6 +16722,120 @@
 		)
 	)
 	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 322.58 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b701583a-6cd6-4a9f-92c3-a23971bb0a95")
+		(property "Reference" "SW1"
+			(at 320.04 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PAIR"
+			(at 320.04 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_TS-1088-xR020"
+			(at 322.58 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C720477.html"
+			(at 322.58 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "U6 pairing button: hold to short KEY to GND"
+			(at 322.58 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer name" "XUNPU"
+			(at 322.58 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer part number" "TS-1088-AR02016"
+			(at 322.58 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "jlc part" "C720477"
+			(at 322.58 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "375f0384-4cde-41b9-95f6-a3feca3cacc8")
+		)
+		(pin "2"
+			(uuid "850aace7-0e06-443d-a981-62056aeb77b3")
+		)
+		(instances
+			(project "anchor_hat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "SW1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_US")
 		(at 170.18 116.84 0)
 		(unit 1)
@@ -14326,7 +16901,7 @@
 				)
 			)
 		)
-		(property "manufacturer name" ""
+		(property "manufacturer name" "UNI-ROYAL"
 			(at 170.18 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -14337,7 +16912,7 @@
 				)
 			)
 		)
-		(property "manufacturer part number" ""
+		(property "manufacturer part number" "0603WAF2003T5E"
 			(at 170.18 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -14348,7 +16923,7 @@
 				)
 			)
 		)
-		(property "jlc part" ""
+		(property "jlc part" "C25811"
 			(at 170.18 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -14518,7 +17093,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "13.3kOhm"
+		(property "Value" "13kOhm"
 			(at 229.87 128.2699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14551,6 +17126,17 @@
 				)
 			)
 		)
+		(property "jlc part" "C22797"
+			(at 227.33 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Resistor, US symbol"
 			(at 227.33 127 0)
 			(hide yes)
@@ -14562,7 +17148,7 @@
 				)
 			)
 		)
-		(property "manufacturer name" ""
+		(property "manufacturer name" "UNI-ROYAL"
 			(at 227.33 127 0)
 			(hide yes)
 			(show_name no)
@@ -14573,7 +17159,7 @@
 				)
 			)
 		)
-		(property "manufacturer part number" ""
+		(property "manufacturer part number" "0603WAF1302T5E"
 			(at 227.33 127 0)
 			(hide yes)
 			(show_name no)
@@ -14665,7 +17251,7 @@
 				)
 			)
 		)
-		(property "manufacturer name" ""
+		(property "manufacturer name" "UNI-ROYAL"
 			(at 191.77 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -14676,7 +17262,7 @@
 				)
 			)
 		)
-		(property "manufacturer part number" ""
+		(property "manufacturer part number" "1206W4F4701T5E"
 			(at 191.77 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -14687,7 +17273,7 @@
 				)
 			)
 		)
-		(property "jlc part" ""
+		(property "jlc part" "C17936"
 			(at 191.77 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -14831,6 +17417,122 @@
 		)
 	)
 	(symbol
+		(lib_id "Transistor_FET:Q_PMOS_GDS")
+		(at 345.44 45.72 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c4f3e1dc-13d4-4c3a-a8d3-4b5c3a8ebaf5")
+		(property "Reference" "Q4"
+			(at 345.44 38.1 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AOD4185"
+			(at 345.44 40.64 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
+			(at 345.44 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.aosmd.com/res/data_sheets/AOD4185.pdf"
+			(at 345.44 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Remote kill switch: high-side switch for all of +24V (buck/Pi, motors, slip ring)"
+			(at 345.44 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer name" "AOS"
+			(at 345.44 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer part number" "AOD4185"
+			(at 345.44 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "jlc part" "C400894"
+			(at 345.44 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6a59e997-58eb-432b-a65e-f25ff9181b64")
+		)
+		(pin "2"
+			(uuid "dd3faa95-d73b-42bf-a032-23d2ca0823fd")
+		)
+		(pin "3"
+			(uuid "a1dba37b-0519-4d1b-9053-ef4c87d255c4")
+		)
+		(instances
+			(project "anchor_hat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "Q4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_US")
 		(at 168.91 149.86 0)
 		(unit 1)
@@ -14896,7 +17598,7 @@
 				)
 			)
 		)
-		(property "manufacturer name" ""
+		(property "manufacturer name" "UNI-ROYAL"
 			(at 168.91 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -14907,7 +17609,7 @@
 				)
 			)
 		)
-		(property "manufacturer part number" ""
+		(property "manufacturer part number" "0603WAF1003T5E"
 			(at 168.91 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -14918,7 +17620,7 @@
 				)
 			)
 		)
-		(property "jlc part" ""
+		(property "jlc part" "C25803"
 			(at 168.91 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -15263,6 +17965,120 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
+		(at 335.28 67.31 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d9d3b9b5-91a9-4451-84ff-647165395475")
+		(property "Reference" "R19"
+			(at 332.74 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100kOhm"
+			(at 332.74 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 335.28 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 335.28 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Q5 gate pull-down; off when receiver absent or unpowered"
+			(at 335.28 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer name" "UNI-ROYAL"
+			(at 335.28 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer part number" "0603WAF1003T5E"
+			(at 335.28 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "jlc part" "C25803"
+			(at 335.28 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f3b99ac3-d08f-44c0-8f37-bf891bf31472")
+		)
+		(pin "2"
+			(uuid "6f63e2b1-18fc-4ffb-a7ad-5c208735635b")
+		)
+		(instances
+			(project "anchor_hat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "R19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
 		(at 125.73 58.42 0)
 		(unit 1)
 		(body_style 1)
@@ -15317,6 +18133,17 @@
 				)
 			)
 		)
+		(property "jlc part" "C21190"
+			(at 125.73 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Resistor, US symbol"
 			(at 125.73 58.42 0)
 			(hide yes)
@@ -15328,7 +18155,7 @@
 				)
 			)
 		)
-		(property "manufacturer name" ""
+		(property "manufacturer name" "UNI-ROYAL"
 			(at 125.73 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -15339,7 +18166,7 @@
 				)
 			)
 		)
-		(property "manufacturer part number" ""
+		(property "manufacturer part number" "0603WAF1001T5E"
 			(at 125.73 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -15360,6 +18187,83 @@
 			(project "anchor_hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 353.06 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dbbda129-fd94-48cf-9c19-650c06ae0a3c")
+		(property "Reference" "#PWR046"
+			(at 353.06 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 353.06 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 353.06 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 353.06 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 353.06 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a1d5b0f4-a735-49e8-974c-c6dd36f838ea")
+		)
+		(instances
+			(project "anchor_hat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)
@@ -15431,7 +18335,7 @@
 				)
 			)
 		)
-		(property "manufacturer name" ""
+		(property "manufacturer name" "UNI-ROYAL"
 			(at 148.59 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -15442,7 +18346,7 @@
 				)
 			)
 		)
-		(property "manufacturer part number" ""
+		(property "manufacturer part number" "0603WAF1003T5E"
 			(at 148.59 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -15453,7 +18357,7 @@
 				)
 			)
 		)
-		(property "jlc part" ""
+		(property "jlc part" "C25803"
 			(at 148.59 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -15741,7 +18645,7 @@
 				)
 			)
 		)
-		(property "manufacturer name" ""
+		(property "manufacturer name" "YAGEO"
 			(at 179.07 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -15752,7 +18656,7 @@
 				)
 			)
 		)
-		(property "manufacturer part number" ""
+		(property "manufacturer part number" "CC0603KRX7R9BB104"
 			(at 179.07 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -15763,7 +18667,7 @@
 				)
 			)
 		)
-		(property "jlc part" ""
+		(property "jlc part" "C14663"
 			(at 179.07 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -15784,6 +18688,120 @@
 			(project "anchor_hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "C10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 353.06 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e5ea3c67-28d6-4d0c-bd24-6be924114feb")
+		(property "Reference" "C13"
+			(at 355.6 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10 uf"
+			(at 355.6 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 353.06 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 353.06 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "78L05 output"
+			(at 353.06 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer name" "Samsung"
+			(at 353.06 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer part number" "CL21A106KAYNNNE"
+			(at 353.06 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "jlc part" "C15850"
+			(at 353.06 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b24a04e1-a5b1-4733-b70a-3f3784b7f9b1")
+		)
+		(pin "2"
+			(uuid "c7476b63-d9c6-45fb-931b-31d4eb90c22c")
+		)
+		(instances
+			(project "anchor_hat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -15844,6 +18862,17 @@
 				)
 			)
 		)
+		(property "jlc part" "C96123"
+			(at 243.84 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 243.84 123.19 0)
 			(hide yes)
@@ -15855,7 +18884,7 @@
 				)
 			)
 		)
-		(property "manufacturer name" ""
+		(property "manufacturer name" "Samsung"
 			(at 243.84 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -15866,7 +18895,7 @@
 				)
 			)
 		)
-		(property "manufacturer part number" ""
+		(property "manufacturer part number" "CL31A476MPHNNNE"
 			(at 243.84 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -16221,6 +19250,126 @@
 		)
 	)
 	(symbol
+		(lib_id "stringman:RX480E-1A")
+		(at 309.88 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f3d245d8-5745-4052-9342-315c4b3acf19")
+		(property "Reference" "U6"
+			(at 304.8 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "RX480E-1A"
+			(at 304.8 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
+			(at 309.88 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://qiachip.com/products/rx480e-1a-dc2v-3v-5v-1ch-output-433mhz-rf-receiver-learning-code-decoder-module-433-mhz-wireless-for-remote-controls-1527-2262-encoding"
+			(at 309.88 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "433 MHz remote receiver; set OUT to toggle mode. OUT high = board on. Pair in the workshop by touching KEY to GND"
+			(at 309.88 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer name" "QIACHIP"
+			(at 309.88 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer part number" "RX480E-1A"
+			(at 309.88 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "jlc part" ""
+			(at 309.88 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e7c3a789-1f88-4ec0-aae0-6eff31a34aef")
+		)
+		(pin "1"
+			(uuid "9db653c7-10ff-46d1-b838-13a63f2963a1")
+		)
+		(pin "3"
+			(uuid "e9dc73b1-957d-42cf-931f-2e697859a5e5")
+		)
+		(pin "4"
+			(uuid "88031e76-45fd-45a8-b207-bc50ecd7d58d")
+		)
+		(instances
+			(project "anchor_hat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "U6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:Conn_01x02_Socket")
 		(at 223.52 60.96 0)
 		(unit 1)
@@ -16400,7 +19549,7 @@
 				)
 			)
 		)
-		(property "manufacturer part number" "TPS54302DDCT"
+		(property "manufacturer part number" "TPS54302DDCR"
 			(at 184.15 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -16444,6 +19593,83 @@
 			(project "anchor_hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "U4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 299.72 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fe0bf269-8d7f-40ec-81e3-3c2e35d0a935")
+		(property "Reference" "#PWR043"
+			(at 299.72 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 299.72 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 299.72 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 299.72 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 299.72 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "325a80d4-8498-4d49-b1d7-288d0015cf93")
+		)
+		(instances
+			(project "anchor_hat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
