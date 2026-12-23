@@ -9932,6 +9932,127 @@
 		)
 		(uuid "f9b80c2b-5447-4c6b-b35d-cb6b75fa7978")
 	)
+	(wire
+		(pts
+			(xy 325.12 83.82) (xy 330.2 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3cc32e56-d01e-496c-87aa-3cbb62d7d05a")
+	)	(symbol
+		(lib_id "Device:R_US")
+		(at 321.31 73.66 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d4e19669-6b07-42aa-9674-bf7fbe8fbf5b")
+		(property "Reference" "R21"
+			(at 321.31 76.2 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1kOhm"
+			(at 321.31 71.12 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 321.31 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 321.31 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Series resistor between U6 KEY and the PAIR button"
+			(at 321.31 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer name" "UNI-ROYAL"
+			(at 321.31 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer part number" "0603WAF1001T5E"
+			(at 321.31 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "jlc part" "C21190"
+			(at 321.31 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7463ee99-f3d4-4b72-9c4d-f8f44012e51e")
+		)
+		(pin "2"
+			(uuid "9898028e-ae46-4ee3-891d-f2e5bfad722f")
+		)
+		(instances
+			(project "anchor_hat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "R21")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "power:+5V")
 		(at 76.2 24.13 0)
@@ -10281,6 +10402,17 @@
 				)
 			)
 		)
+		(property "jlc part" "C5124634"
+			(at -57.15 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" ""
 			(at 66.04 50.8 0)
 			(show_name no)
@@ -10291,7 +10423,7 @@
 				)
 			)
 		)
-		(property "manufacturer name" ""
+		(property "manufacturer name" "BOOMELE"
 			(at 66.04 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -10302,7 +10434,7 @@
 				)
 			)
 		)
-		(property "manufacturer part number" ""
+		(property "manufacturer part number" "2.54-2*20P"
 			(at 66.04 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -16284,7 +16416,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 327.66 73.66 0)
+		(at 330.2 83.82 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16294,7 +16426,7 @@
 		(dnp no)
 		(uuid "ae078f42-6684-4947-bddc-8ebb4f0d51ee")
 		(property "Reference" "#PWR048"
-			(at 327.66 80.01 0)
+			(at 330.2 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16305,7 +16437,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 327.66 78.74 0)
+			(at 330.2 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16315,7 +16447,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 327.66 73.66 0)
+			(at 330.2 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16326,7 +16458,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 327.66 73.66 0)
+			(at 330.2 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16337,7 +16469,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 327.66 73.66 0)
+			(at 330.2 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16542,7 +16674,7 @@
 				)
 			)
 		)
-		(property "manufacturer name" " Microchip Tech"
+		(property "manufacturer name" "Microchip Tech"
 			(at 100.33 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -16553,7 +16685,7 @@
 				)
 			)
 		)
-		(property "manufacturer part number" " MCP2515-I/ST"
+		(property "manufacturer part number" "MCP2515T-I/ST"
 			(at 100.33 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -16564,7 +16696,7 @@
 				)
 			)
 		)
-		(property "jlc part" "C15193"
+		(property "jlc part" "C185941"
 			(at 100.33 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -16723,7 +16855,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 322.58 73.66 0)
+		(at 325.12 78.74 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16733,7 +16865,7 @@
 		(dnp no)
 		(uuid "b701583a-6cd6-4a9f-92c3-a23971bb0a95")
 		(property "Reference" "SW1"
-			(at 320.04 77.47 0)
+			(at 329.57 77.47 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16744,7 +16876,7 @@
 			)
 		)
 		(property "Value" "PAIR"
-			(at 320.04 80.01 0)
+			(at 329.57 80.01 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16755,7 +16887,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_SMD:SW_SPST_TS-1088-xR020"
-			(at 322.58 68.58 0)
+			(at 325.12 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16766,7 +16898,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/product-detail/C720477.html"
-			(at 322.58 68.58 0)
+			(at 325.12 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16776,8 +16908,8 @@
 				)
 			)
 		)
-		(property "Description" "U6 pairing button: hold to short KEY to GND"
-			(at 322.58 73.66 0)
+		(property "Description" "U6 pairing button: hold to pull KEY to GND through R21"
+			(at 325.12 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16788,7 +16920,7 @@
 			)
 		)
 		(property "manufacturer name" "XUNPU"
-			(at 322.58 73.66 0)
+			(at 325.12 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16799,7 +16931,7 @@
 			)
 		)
 		(property "manufacturer part number" "TS-1088-AR02016"
-			(at 322.58 73.66 0)
+			(at 325.12 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16810,7 +16942,7 @@
 			)
 		)
 		(property "jlc part" "C720477"
-			(at 322.58 73.66 0)
+			(at 325.12 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19255,7 +19387,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)

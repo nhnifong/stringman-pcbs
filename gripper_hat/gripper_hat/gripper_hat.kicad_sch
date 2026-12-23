@@ -4351,6 +4351,192 @@
 			)
 			(embedded_fonts no)
 		)
+			(symbol "Jumper:SolderJumper_2_Open"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(property "Reference" "JP"
+				(at 0 2.032 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SolderJumper_2_Open"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Solder Jumper, 2-pole, open"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "solder jumper SPST"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "SolderJumper*Open*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "SolderJumper_2_Open_0_1"
+				(polyline
+					(pts
+						(xy -0.254 1.016) (xy -0.254 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 1.016) (xy 0.254 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Open_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(text "half duplex circuit"
 		(exclude_from_sim no)
@@ -6415,6 +6601,26 @@
 		)
 		(uuid "fd0a78f9-9ddc-4dfc-9bc8-ea508f919ef9")
 	)
+	(label "U3_FB"
+		(at 73.66 57.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a8991cb4-1f92-4f86-ac32-a82ef817060e")
+	)
+	(label "U3_FB"
+		(at 88.9 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "673bb937-fb08-4299-91dc-40f04066d346")
+	)
 	(label "GPIO4{slash}GPCLK0"
 		(at 113.03 114.3 0)
 		(effects
@@ -6534,6 +6740,437 @@
 			(justify left bottom)
 		)
 		(uuid "fc5b0ef1-2b77-4f4e-b9c5-ac972993ffe1")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 92.71 71.12 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "05b49614-f4b3-4a7f-830a-42f50a471723")
+		(property "Reference" "R19"
+			(at 92.71 68.58 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "13k"
+			(at 92.71 73.66 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 92.71 71.12 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 92.71 71.12 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part #" "C22797"
+			(at 92.71 71.12 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Parallels R15 when JP1 is bridged: motor rail 7.48V -> 12.06V"
+			(at 92.71 71.12 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Availability" ""
+			(at 92.71 71.12 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Check_prices" ""
+			(at 92.71 71.12 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description_1" ""
+			(at 92.71 71.12 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MANUFACTURER" "UNI-ROYAL"
+			(at 92.71 71.12 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MF" ""
+			(at 92.71 71.12 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MP" "0603WAF1302T5E"
+			(at 92.71 71.12 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PARTREV" ""
+			(at 92.71 71.12 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Package" ""
+			(at 92.71 71.12 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Price" ""
+			(at 92.71 71.12 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 92.71 71.12 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "STANDARD" ""
+			(at 92.71 71.12 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 92.71 71.12 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "dfcd90e7-e507-47f3-9ba9-be3437449a18")
+		)
+		(pin "1"
+			(uuid "f68a6bc2-9bfa-4951-8dd0-5b7b6ea240a7")
+		)
+		(instances
+			(project "gripper_hat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "R19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 100.33 71.12 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "6f898c33-b718-46d2-9927-f3594991dc91")
+		(property "Reference" "JP1"
+			(at 100.33 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "12V"
+			(at 100.33 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+			(at 100.33 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 100.33 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part #" ""
+			(at 100.33 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Motor rail select: open = 7.48V, bridged = 12.06V"
+			(at 100.33 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Availability" ""
+			(at 100.33 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Check_prices" ""
+			(at 100.33 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description_1" ""
+			(at 100.33 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MANUFACTURER" ""
+			(at 100.33 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MF" ""
+			(at 100.33 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MP" ""
+			(at 100.33 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PARTREV" ""
+			(at 100.33 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Package" ""
+			(at 100.33 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Price" ""
+			(at 100.33 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Purchase-URL" ""
+			(at 100.33 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "STANDARD" ""
+			(at 100.33 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SnapEDA_Link" ""
+			(at 100.33 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "0aab2b9f-1c4a-4e6b-893c-17d804c6920d")
+		)
+		(pin "1"
+			(uuid "68be80e7-27fc-4f83-999c-806886bdb47f")
+		)
+		(instances
+			(project "gripper_hat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "JP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 104.14 71.12 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d9afacc7-efad-4990-8002-fb5e05cdbcc5")
+		(property "Reference" "#PWR049"
+			(at 104.14 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 104.14 75.565 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 104.14 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 104.14 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b3454152-5163-471a-924d-99a19483cd08")
+		)
+		(instances
+			(project "gripper_hat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR049")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "power:+5V")
@@ -6830,6 +7467,15 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Part #" "C36191"
+			(at 24.13 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Description" "Generic connector, double row, 02x06, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 147.32 111.76 0)
 			(effects
@@ -6866,7 +7512,7 @@
 				(hide yes)
 			)
 		)
-		(property "MANUFACTURER" ""
+		(property "MANUFACTURER" "BOOMELE"
 			(at 147.32 111.76 0)
 			(effects
 				(font
@@ -6884,7 +7530,7 @@
 				(hide yes)
 			)
 		)
-		(property "MP" ""
+		(property "MP" "2.54-2*6PFemale"
 			(at 147.32 111.76 0)
 			(effects
 				(font
@@ -7280,6 +7926,15 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Part #" "C23114"
+			(at 93.98 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Description" "Resistor"
 			(at 93.98 60.96 0)
 			(effects
@@ -7316,7 +7971,7 @@
 				(hide yes)
 			)
 		)
-		(property "MANUFACTURER" ""
+		(property "MANUFACTURER" "UNI-ROYAL"
 			(at 93.98 60.96 0)
 			(effects
 				(font
@@ -7334,7 +7989,7 @@
 				(hide yes)
 			)
 		)
-		(property "MP" ""
+		(property "MP" "0603WAF8661T5E"
 			(at 93.98 60.96 0)
 			(effects
 				(font
@@ -8269,6 +8924,24 @@
 				(hide yes)
 			)
 		)
+		(property "MP" "0603WAF1001T5E"
+			(at 256.54 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MANUFACTURER" "UNI-ROYAL"
+			(at 256.54 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Description" "Gate series resistor from GPIO18"
 			(at 256.54 100.33 0)
 			(effects
@@ -8278,7 +8951,7 @@
 				(hide yes)
 			)
 		)
-		(property "JLCPCB Part #" ""
+		(property "JLCPCB Part #" "C21190"
 			(at 256.54 100.33 0)
 			(effects
 				(font
@@ -8599,6 +9272,15 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Part #" "C25803"
+			(at 226.06 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Description" "Resistor"
 			(at 226.06 55.88 0)
 			(effects
@@ -8635,7 +9317,7 @@
 				(hide yes)
 			)
 		)
-		(property "MANUFACTURER" ""
+		(property "MANUFACTURER" "UNI-ROYAL"
 			(at 226.06 55.88 0)
 			(effects
 				(font
@@ -8653,7 +9335,7 @@
 				(hide yes)
 			)
 		)
-		(property "MP" ""
+		(property "MP" "0603WAF1003T5E"
 			(at 226.06 55.88 0)
 			(effects
 				(font
@@ -8774,6 +9456,15 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Part #" "C25804"
+			(at 44.45 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Description" "Resistor"
 			(at 44.45 127 0)
 			(effects
@@ -8810,7 +9501,7 @@
 				(hide yes)
 			)
 		)
-		(property "MANUFACTURER" ""
+		(property "MANUFACTURER" "UNI-ROYAL"
 			(at 44.45 127 90)
 			(effects
 				(font
@@ -8828,7 +9519,7 @@
 				(hide yes)
 			)
 		)
-		(property "MP" ""
+		(property "MP" "0603WAF1002T5E"
 			(at 44.45 127 90)
 			(effects
 				(font
@@ -9748,6 +10439,15 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Part #" "C23186"
+			(at 168.91 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Description" "Resistor"
 			(at 168.91 87.63 0)
 			(effects
@@ -9784,7 +10484,7 @@
 				(hide yes)
 			)
 		)
-		(property "MANUFACTURER" ""
+		(property "MANUFACTURER" "UNI-ROYAL"
 			(at 168.91 87.63 90)
 			(effects
 				(font
@@ -9802,7 +10502,7 @@
 				(hide yes)
 			)
 		)
-		(property "MP" ""
+		(property "MP" "0603WAF5101T5E"
 			(at 168.91 87.63 90)
 			(effects
 				(font
@@ -9923,6 +10623,24 @@
 				(hide yes)
 			)
 		)
+		(property "MP" "0603WAF1002T5E"
+			(at 267.97 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MANUFACTURER" "UNI-ROYAL"
+			(at 267.97 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Description" "Gate series resistor from GPIO18"
 			(at 267.97 96.52 0)
 			(effects
@@ -9932,7 +10650,7 @@
 				(hide yes)
 			)
 		)
-		(property "JLCPCB Part #" ""
+		(property "JLCPCB Part #" "C25804"
 			(at 267.97 96.52 0)
 			(effects
 				(font
@@ -10482,7 +11200,7 @@
 				)
 			)
 		)
-		(property "Value" "13.3kOhm"
+		(property "Value" "13kOhm"
 			(at 220.98 62.23 0)
 			(effects
 				(font
@@ -10500,6 +11218,15 @@
 			)
 		)
 		(property "Datasheet" "~"
+			(at 226.06 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "JLCPCB Part #" "C22797"
 			(at 226.06 63.5 0)
 			(effects
 				(font
@@ -10544,7 +11271,7 @@
 				(hide yes)
 			)
 		)
-		(property "MANUFACTURER" ""
+		(property "MANUFACTURER" "UNI-ROYAL"
 			(at 226.06 63.5 0)
 			(effects
 				(font
@@ -10562,7 +11289,7 @@
 				(hide yes)
 			)
 		)
-		(property "MP" ""
+		(property "MP" "0603WAF1302T5E"
 			(at 226.06 63.5 0)
 			(effects
 				(font
@@ -10686,6 +11413,15 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Part #" "C25804"
+			(at 72.39 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Description" "Resistor"
 			(at 72.39 85.09 0)
 			(effects
@@ -10722,7 +11458,7 @@
 				(hide yes)
 			)
 		)
-		(property "MANUFACTURER" ""
+		(property "MANUFACTURER" "UNI-ROYAL"
 			(at 72.39 85.09 0)
 			(effects
 				(font
@@ -10740,7 +11476,7 @@
 				(hide yes)
 			)
 		)
-		(property "MP" ""
+		(property "MP" "0603WAF1002T5E"
 			(at 72.39 85.09 0)
 			(effects
 				(font
@@ -12444,6 +13180,15 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Part #" "C25804"
+			(at 63.5 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Description" "Resistor"
 			(at 63.5 118.11 0)
 			(effects
@@ -12480,7 +13225,7 @@
 				(hide yes)
 			)
 		)
-		(property "MANUFACTURER" ""
+		(property "MANUFACTURER" "UNI-ROYAL"
 			(at 63.5 118.11 90)
 			(effects
 				(font
@@ -12498,7 +13243,7 @@
 				(hide yes)
 			)
 		)
-		(property "MP" ""
+		(property "MP" "0603WAF1002T5E"
 			(at 63.5 118.11 90)
 			(effects
 				(font
@@ -13275,6 +14020,15 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Part #" "C25804"
+			(at 91.44 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Description" "Resistor"
 			(at 91.44 130.81 0)
 			(effects
@@ -13311,7 +14065,7 @@
 				(hide yes)
 			)
 		)
-		(property "MANUFACTURER" ""
+		(property "MANUFACTURER" "UNI-ROYAL"
 			(at 91.44 130.81 0)
 			(effects
 				(font
@@ -13329,7 +14083,7 @@
 				(hide yes)
 			)
 		)
-		(property "MP" ""
+		(property "MP" "0603WAF1002T5E"
 			(at 91.44 130.81 0)
 			(effects
 				(font
@@ -14142,6 +14896,15 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Part #" "C25804"
+			(at 91.44 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Description" "Resistor"
 			(at 91.44 111.76 0)
 			(effects
@@ -14178,7 +14941,7 @@
 				(hide yes)
 			)
 		)
-		(property "MANUFACTURER" ""
+		(property "MANUFACTURER" "UNI-ROYAL"
 			(at 91.44 111.76 0)
 			(effects
 				(font
@@ -14196,7 +14959,7 @@
 				(hide yes)
 			)
 		)
-		(property "MP" ""
+		(property "MP" "0603WAF1002T5E"
 			(at 91.44 111.76 0)
 			(effects
 				(font
@@ -14941,7 +15704,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ADS1015IDGSR"
+		(property "Value" "ADS1015BQDGSRQ1"
 			(at 99.9333 162.56 0)
 			(effects
 				(font
@@ -15004,7 +15767,7 @@
 				(hide yes)
 			)
 		)
-		(property "MANUFACTURER" ""
+		(property "MANUFACTURER" "Texas Instruments"
 			(at 97.79 175.26 0)
 			(effects
 				(font
@@ -15022,7 +15785,7 @@
 				(hide yes)
 			)
 		)
-		(property "MP" ""
+		(property "MP" "ADS1015BQDGSRQ1"
 			(at 97.79 175.26 0)
 			(effects
 				(font
@@ -15085,7 +15848,7 @@
 				(hide yes)
 			)
 		)
-		(property "JLCPCB Part #" "C193969"
+		(property "JLCPCB Part #" "C701605"
 			(at 97.79 175.26 0)
 			(effects
 				(font
@@ -16151,6 +16914,15 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Part #" "C25803"
+			(at 93.98 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Description" "Resistor"
 			(at 93.98 53.34 0)
 			(effects
@@ -16187,7 +16959,7 @@
 				(hide yes)
 			)
 		)
-		(property "MANUFACTURER" ""
+		(property "MANUFACTURER" "UNI-ROYAL"
 			(at 93.98 53.34 0)
 			(effects
 				(font
@@ -16205,7 +16977,7 @@
 				(hide yes)
 			)
 		)
-		(property "MP" ""
+		(property "MP" "0603WAF1003T5E"
 			(at 93.98 53.34 0)
 			(effects
 				(font
@@ -16392,6 +17164,24 @@
 				(hide yes)
 			)
 		)
+		(property "MP" "0603WAF1001T5E"
+			(at 241.3 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MANUFACTURER" "UNI-ROYAL"
+			(at 241.3 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Description" "Gate series resistor from GPIO18"
 			(at 241.3 80.01 0)
 			(effects
@@ -16401,7 +17191,7 @@
 				(hide yes)
 			)
 		)
-		(property "JLCPCB Part #" ""
+		(property "JLCPCB Part #" "C21190"
 			(at 241.3 80.01 0)
 			(effects
 				(font
@@ -17405,6 +18195,15 @@
 				(hide yes)
 			)
 		)
+		(property "JLCPCB Part #" "C25804"
+			(at 44.45 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Description" "Resistor"
 			(at 44.45 123.19 0)
 			(effects
@@ -17441,7 +18240,7 @@
 				(hide yes)
 			)
 		)
-		(property "MANUFACTURER" ""
+		(property "MANUFACTURER" "UNI-ROYAL"
 			(at 44.45 123.19 90)
 			(effects
 				(font
@@ -17459,7 +18258,7 @@
 				(hide yes)
 			)
 		)
-		(property "MP" ""
+		(property "MP" "0603WAF1002T5E"
 			(at 44.45 123.19 90)
 			(effects
 				(font
