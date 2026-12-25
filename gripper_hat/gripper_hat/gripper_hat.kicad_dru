@@ -1,0 +1,9 @@
+(version 1)
+
+# LSM6DS3TR-C (LGA-14, 0.5 mm pitch): the footprint's own pads are 0.15 mm
+# apart, which JLCPCB can make. Applies only between two pads of U5; every
+# other clearance keeps its net class value.
+(rule "U5 accelerometer pad-to-pad clearance"
+	(condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U5') && B.memberOfFootprint('U5')")
+	(constraint clearance (min 0.15mm))
+)

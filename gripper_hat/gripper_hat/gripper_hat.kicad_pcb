@@ -4572,6 +4572,19 @@
 				)
 			)
 		)
+		(property "JLCPCB Part #" "C13585"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cf6ae865-8d50-45d0-9314-74d9716e118f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/305aa186-8061-4685-bcfc-82c611a7c1a9")
 		(sheetname "/")
@@ -9029,6 +9042,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8b21015c-9a51-4882-8ef7-d84fbda630b9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C13585"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "80ae0b95-edce-47df-883c-fa2ffd03f2b0")
 			(effects
 				(font
 					(size 1 1)
