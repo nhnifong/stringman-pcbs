@@ -1,6 +1,6 @@
 "Reference","Qty","Value","Exclude from Board","Footprint","JLCPCB Part #"
 "C1,C3,C5,C6,C10,C14","6","100nf","","Capacitor_SMD:C_0603_1608Metric",""
-"C2,C12","2","10 uf","","Capacitor_SMD:C_1206_3216Metric",""
+"C2,C12","2","10 uf","","Capacitor_SMD:C_1206_3216Metric","C13585"
 "C4,C8,C16,C17,C19,C20","6","22 uf","","Capacitor_SMD:C_1206_3216Metric","C12891"
 "C9,C18","2","100µF","","Capacitor_SMD:CP_Elec_6.3x7.7","C3339"
 "C11","1","47 pf","","Capacitor_SMD:C_0603_1608Metric",""
